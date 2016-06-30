@@ -1,0 +1,2 @@
+## Welcome to the propra16.florian_dt wiki
+Im Unterordner [doc](https://github.com/Florian-Dt/propra16/tree/master/doc) sind die Dokumentationen zu finden, im Unterordner [src](https://github.com/Florian-Dt/propra16/tree/master/src) die eigentlichen Packages.
